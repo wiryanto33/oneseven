@@ -29,7 +29,7 @@
                             @endif
                         </div>
                         <h2 class="mb-2 text-lg font-bold text-gray-800">{{ $store->name }}</h2>
-                        {{-- <p class="mb-4 text-sm text-gray-500">{{!! $store->description !!}}</p> --}}
+                        <p class="mb-4 text-sm text-gray-500">{!! $store->description !!}</p>
                         @if ($store->address)
                             <div
                                 class="flex items-center w-full gap-2 px-3 py-2 text-sm text-gray-500 rounded-lg bg-gray-50">
@@ -89,7 +89,7 @@
                     @endif
                 </div>
                 <h4 class="mt-3 mb-1 text-xl font-semibold text-gray-800">{{ $store->name }}</h4>
-                <p class="text-sm text-gray-500">{{ $store->description }}</p>
+                <p class="text-sm text-gray-500">{!! $store->description!!}</p>
                 @if ($store->address)
                     <div class="flex items-start gap-2 mt-2 text-sm text-gray-500">
                         <i class="bi bi-geo-alt-fill text-primary mt-0.5 flex-shrink-0"></i>
